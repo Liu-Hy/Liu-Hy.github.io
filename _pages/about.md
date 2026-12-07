@@ -15,7 +15,7 @@ I am Haoyang Liu<a href="#name-note" style="text-decoration: none; color: inheri
 I work on **trustworthy AI** at two levels:
 
 - **The data a model learns from.** I study how to train robust models with far less data. My main approach has been dataset distillation, which compresses a large training set into a small synthetic one that still yields accurate models ([ICCV 2025](https://arxiv.org/abs/2311.18531)), and can further have adversarial robustness built in ([AAAI 2025](https://arxiv.org/abs/2403.10045)). I also study how to evaluate and improve model robustness ([ICLR 2024](https://arxiv.org/abs/2308.10632), [CPAL 2025 Oral](https://arxiv.org/abs/2403.10476)).
-- **The system in which models reason together.** The protocol that coordinates multiple LLM agents decides whether the system is more reliable than a single agent or less. For scientific discovery, I study how the harness that coordinates coding agents should balance procedural control with autonomy ([GenoTEX](https://liu-hy.github.io/GenoTEX/), [GenoMAS](https://liu-hy.github.io/GenoMAS/)).
+- **The system in which models reason together.** I study how to design the harness coordinating multiple LLM agents to contain error cascades across workflow steps and across agents. One important application is scientific discovery, where scientific validity relies on a careful balance between procedural control and agent autonomy ([GenoTEX](https://liu-hy.github.io/GenoTEX/), [GenoMAS](https://liu-hy.github.io/GenoMAS/)).
 
 Currently, I am interested in making **multi-agent reasoning** reliable and transparent: resolving conflicts among LLM agents through structured protocols grounded in computational argumentation, and through RL post-training.
 
